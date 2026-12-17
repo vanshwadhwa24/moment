@@ -19,9 +19,9 @@ module.exports = {
                 };
             },
             fn: function () {
-                zeroFillMath((Math.random() * 1e5) | 0, 5);
-                zeroFillMath((Math.random() * 1e5) | 0, 10);
-                zeroFillMath((Math.random() * 1e10) | 0, 20);
+                zeroFillMath(Math.trunc(Math.random() * 1e5), 5);
+                zeroFillMath(Math.trunc(Math.random() * 1e5), 10);
+                zeroFillMath(Math.trunc(Math.random() * 1e10), 20);
             },
             async: true,
         },
@@ -38,9 +38,9 @@ module.exports = {
                 };
             },
             fn: function () {
-                zeroFillWhile((Math.random() * 1e5) | 0, 5);
-                zeroFillWhile((Math.random() * 1e5) | 0, 10);
-                zeroFillWhile((Math.random() * 1e10) | 0, 20);
+                zeroFillWhile(Math.trunc(Math.random() * 1e5), 5);
+                zeroFillWhile(Math.trunc(Math.random() * 1e5), 10);
+                zeroFillWhile(Math.trunc(Math.random() * 1e10), 20);
             },
             async: true,
         },
