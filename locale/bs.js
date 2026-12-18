@@ -46,7 +46,7 @@
                 }
                 return result;
             case 'h':
-                return withoutSuffix ? 'jedan sat' : 'jedan sat';
+                return 'jedan sat';
             case 'hh':
                 if (number === 1) {
                     result += 'sat';
